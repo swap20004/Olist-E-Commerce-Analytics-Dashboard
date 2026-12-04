@@ -18,3 +18,7 @@ https://drive.google.com/drive/folders/1A6Vn-whch5IxExS9DVCxPhPA4TCI3laz?usp=sha
 * No. of Orders with Review Score 5 and Payment Type
 * Avg No. of Delivery Days for Pet Shop vs Others
 * Avg Price and Payment for Sao Paulo vs Others
+
+
+## Dashboard Interaction
+
