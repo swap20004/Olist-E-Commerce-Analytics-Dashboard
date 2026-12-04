@@ -7,3 +7,14 @@ This project focuses on analyzing e-commerce order, payment, delivery, and custo
 https://drive.google.com/drive/folders/1A6Vn-whch5IxExS9DVCxPhPA4TCI3laz?usp=sharing
 
 
+## Questions(KPI)
+
+* Total Orders
+* Total Revenue
+* Avg Ratings
+* Avg Days
+* Relationship Between Shipping Days vs Review Score
+* Weekday vs Weekend Payment Statistics
+* No. of Orders with Review Score 5 and Payment Type
+* Avg No. of Delivery Days for Pet Shop vs Others
+* Avg Price and Payment for Sao Paulo vs Others
