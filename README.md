@@ -34,3 +34,22 @@ https://github.com/swap20004/Olist-E-Commerce-Analytics-Dashboard/blob/main/Scre
 * Imported the cleaned dataset into Power BI / Tableau.
 * Created multiple visualizations covering KPI cards, shipping-to-rating trends, payment splits, 5-star order counts by payment method, delivery days, and regional   price/payment comparisons.
 * Added interactive filters (Month, customer_state, order_status, and Reset) to allow dynamic exploration of e-commerce data.
+
+
+## Dashboard
+
+<img width="1413" height="802" alt="Screenshot 2026-12-04 165041" src="https://github.com/user-attachments/assets/6f13aeac-8114-4dcb-ba07-de47d7686ab8" />
+
+
+## Project Insights
+
+* The platform records 96K total orders and 16.01M in total revenue, with an average rating of 4.1 and an average delivery time of 13 days.
+* Longer shipping times negatively impact ratings: average ratings stay high at 4.5 (0–3 days), 4.4 (4–7 days), and 4.3 (8–15 days), before dropping to 3.6 for       deliveries taking 15+ days.
+* Weekday payments account for 11.91M (77.21%) of payment volume compared to 3.51M (22.79%) on weekends, while credit_card leads 5-star orders by a wide margin at    44K (ahead of boleto at 11K, voucher at 2K, and debit_card at 1K).
+* Average delivery days sit at 11 days for pet_shop, 12 days for market_place, and 13 days each for audio and eletronicos.
+* Sao Paulo has a lower average price (109) and average payment value (136) compared to other regions (128 average price and 165 average payment value).
+
+
+  ## Final Conclusion
+
+  The Olist E-Commerce Analytics Dashboard provides valuable insights into order volume, revenue generation, payment preferences, and delivery performance. By        visualizing e-commerce data through interactive dashboards, businesses can shorten shipping times to protect review scores, optimize payment experiences, and       tailor regional pricing strategies.
