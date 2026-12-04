@@ -50,6 +50,6 @@ https://github.com/swap20004/Olist-E-Commerce-Analytics-Dashboard/blob/main/Scre
 * Sao Paulo has a lower average price (109) and average payment value (136) compared to other regions (128 average price and 165 average payment value).
 
 
-  ## Final Conclusion
+## Final Conclusion
 
-  The Olist E-Commerce Analytics Dashboard provides valuable insights into order volume, revenue generation, payment preferences, and delivery performance. By        visualizing e-commerce data through interactive dashboards, businesses can shorten shipping times to protect review scores, optimize payment experiences, and       tailor regional pricing strategies.
+The Olist E-Commerce Analytics Dashboard provides valuable insights into order volume, revenue generation, payment preferences, and delivery performance. By        visualizing e-commerce data through interactive dashboards, businesses can shorten shipping times to protect review scores, optimize payment experiences, and       tailor regional pricing strategies.
